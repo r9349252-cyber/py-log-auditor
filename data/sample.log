@@ -1,0 +1,6 @@
+2026-12-12 08:15:01 INFO auth-service User login succeeded for user_id=104
+2026-12-12 08:15:04 WARNING api-gateway High latency detected: 420ms
+2026-12-12 08:15:09 ERROR db-pool Connection timeout while querying users
+2026-12-12 08:15:12 ERROR db-pool Connection timeout while querying users
+2026-12-12 08:15:18 INFO worker-1 Job completed id=job_88
+2026-12-12 08:15:25 ERROR auth-service Invalid token signature
